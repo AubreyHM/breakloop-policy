@@ -172,23 +172,26 @@
       <h1>Privacy Policy</h1>
       <div class="meta">
         <strong>Application:</strong> BREAKLOOP: Daily AI Levels (<code>com.aubreyhm.breakloop</code>)<br>
-        <strong>Effective Date:</strong> October 24, 2026<br>
-        <strong>Last Updated:</strong> October 24, 2026
+        <strong>Distributed via:</strong> Apple App Store and Google Play<br>
+        <strong>Effective Date:</strong> December 17, 2026<br>
+        <strong>Last Updated:</strong> December 17, 2026
       </div>
     </header>
 
     <main>
       <p>
-        This Privacy Policy explains how <strong>BREAKLOOP: Daily AI Levels</strong> (&ldquo;the App&rdquo;, &ldquo;we&rdquo;, &ldquo;our&rdquo;, or &ldquo;us&rdquo;) collects, uses, protects, and discloses your information when you download, install, and play the App distributed via the Google Play Store under package name <code>com.aubreyhm.breakloop</code>.
+        This Privacy Policy explains how <strong>BREAKLOOP: Daily AI Levels</strong> (&ldquo;the App&rdquo;, &ldquo;we&rdquo;, &ldquo;our&rdquo;, or &ldquo;us&rdquo;) collects, uses, protects, and discloses your information when you download, install, and play the App distributed via the <strong>Apple App Store</strong> and the <strong>Google Play Store</strong> under the identifier <code>com.aubreyhm.breakloop</code>.
       </p>
 
       <div class="highlight-box">
         <strong>Summary of Core Principles:</strong>
         <ul style="margin-top: 0.5rem; margin-bottom: 0;">
-          <li>We respect your privacy and minimize data collection.</li>
-          <li>Core gameplay state (daily level progress, roguelike runs, unlockables) is stored locally on your device.</li>
-          <li>We integrate industry-standard third-party services: <strong>Google AdMob</strong> for serving ads and <strong>Google Play Billing</strong> for in-app purchases.</li>
-          <li>We never sell your personal information.</li>
+          <li>The App is fully playable <strong>without an account</strong>. Your game progress is stored locally on your device by default.</li>
+          <li>An account is <strong>optional</strong> and exists only for cloud save backup: <strong>Sign in with Apple</strong> on iOS, <strong>Google</strong> on Android.</li>
+          <li>If you use an account, your cloud save (gameplay progress) is stored in <strong>Google Firebase</strong> and linked to your account.</li>
+          <li>The App shows ads via <strong>Google AdMob</strong>. On iOS, personalized ads require your explicit permission via the <strong>App Tracking Transparency (ATT)</strong> prompt; on Android, ad personalization is governed by your device&rsquo;s advertising settings and our consent form.</li>
+          <li>You can <strong>delete your account and all associated data</strong> at any time directly in the App (Settings &rarr; Delete Account).</li>
+          <li>We <strong>never sell</strong> your personal information.</li>
         </ul>
       </div>
 
@@ -196,17 +199,39 @@
 
       <h3>A. Information You Provide Directly</h3>
       <p>
-        The App does not require user registration or an account. We do not collect or store your name, physical address, phone number, or passwords.
-      </p>
-
-      <h3>B. Information Collected Automatically by Third-Party Services</h3>
-      <p>
-        When you interact with the App, third-party software development kits (SDKs) may collect certain device and usage information necessary for advertising and transaction fulfillment:
+        The App does not require registration to play. You may optionally create an account for cloud save backup:
       </p>
       <ul>
-        <li><strong>Device Identifiers:</strong> Advertising ID (e.g., Google Advertising ID / GAID), Android ID, device manufacturer, model, operating system version, and system language.</li>
-        <li><strong>Diagnostic & Performance Data:</strong> Crash reports, network connection status, latency, and session performance metrics.</li>
-        <li><strong>Interaction Data:</strong> Ad viewability, clicks, impressions, and rewarded video completion events.</li>
+        <li><strong>On iOS (Sign in with Apple):</strong> Apple may share your <strong>name</strong> (only the first time you authorize the App) and <strong>email address</strong> (which can be Apple&rsquo;s private &ldquo;Hide My Email&rdquo; relay address instead of your real one). You choose what to share in Apple&rsquo;s system dialog.</li>
+        <li><strong>On Android (Google Sign-In):</strong> Google may share your <strong>name</strong>, <strong>email address</strong>, and <strong>profile picture</strong>, subject to the scopes you approve in Google&rsquo;s consent screen.</li>
+        <li><strong>Anonymous play:</strong> the App can also run with an anonymous sign-in that creates no personally identifiable information &mdash; only a random account identifier.</li>
+      </ul>
+      <p>
+        We do not collect your physical address, phone number, or passwords. We never see your Apple or Google password.
+      </p>
+
+      <h3>B. Cloud Save Data (Optional Account)</h3>
+      <p>
+        If you sign in and enable cloud backup, the following gameplay data is stored in <strong>Cloud Firestore</strong> (Google Firebase) and linked to your account identifier (UID):
+      </p>
+      <ul>
+        <li>Level and roguelike run progress, unlocked modifiers and upgrade state</li>
+        <li>Daily challenge streak, best score, and attempt history flags</li>
+        <li>In-app purchase entitlement state (e.g., VIP pass / remove-ads flag)</li>
+        <li>Settings that are part of your save profile</li>
+      </ul>
+      <p>
+        Without an account, none of this data leaves your device.
+      </p>
+
+      <h3>C. Information Collected Automatically by Third-Party Services</h3>
+      <p>
+        When you interact with the App, third-party software development kits (SDKs) may collect certain device and usage information necessary for advertising, analytics, and transaction fulfillment:
+      </p>
+      <ul>
+        <li><strong>Device Identifiers:</strong> on iOS, the Identifier for Advertisers (IDFA) &mdash; only if you grant permission in the ATT prompt; on Android, the Google Advertising ID (GAID) unless you reset or delete it in device settings. Also device manufacturer, model, operating system version, and system language.</li>
+        <li><strong>Diagnostic &amp; Performance Data:</strong> crash reports (Firebase Crashlytics), network connection status, and session performance metrics.</li>
+        <li><strong>Usage &amp; Interaction Data:</strong> gameplay events (level start/complete/fail, boosters used), ad viewability, clicks, impressions, and rewarded video completion events (Firebase Analytics). These events contain no name, email, or other direct personal identifiers.</li>
       </ul>
 
       <h2>2. Third-Party Services and SDKs</h2>
@@ -219,82 +244,110 @@
         We use <strong>Google AdMob</strong> to display advertisements (such as banner ads, interstitial ads, and rewarded video ads). AdMob may collect and process device identifiers, IP addresses, and interaction events to serve contextual or personalized advertisements and prevent fraud.
       </p>
       <p>
+        On iOS, the App asks for your permission to track you across other companies&rsquo; apps and websites via Apple&rsquo;s <strong>App Tracking Transparency</strong> prompt before serving personalized ads. On both platforms, a <strong>consent management form</strong> (Google User Messaging Platform) is presented where required by law before personalized ads are shown.
+      </p>
+      <p>
         For details on how Google processes ad data, please review:
         <br>
-        <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google Advertising &amp; Privacy Policy</a> and 
+        <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google Advertising &amp; Privacy Policy</a> and
         <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.
       </p>
 
-      <h3>B. Google Play Billing (In-App Purchases)</h3>
+      <h3>B. Google Firebase (Accounts, Cloud Save, Analytics, Crash Reports)</h3>
       <p>
-        We use <strong>Google Play Billing</strong> to process financial transactions for in-app purchases (such as cosmetic items, energy, or premium level passes). All payment processing, credit card details, billing addresses, and banking information are handled entirely by Google Play.
+        We use <strong>Firebase Authentication</strong> for the optional account system, <strong>Cloud Firestore</strong> to store your cloud save, <strong>Firebase Analytics</strong> for anonymous usage analytics, and <strong>Firebase Crashlytics</strong> for crash reporting. These services run on Google&rsquo;s infrastructure; see the <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy and Security documentation</a>.
+      </p>
+
+      <h3>C. In-App Purchases (Apple App Store / Google Play Billing)</h3>
+      <p>
+        The App offers an optional one-time purchase (VIP pass / remove ads). On iOS, payments are processed by <strong>Apple</strong> via StoreKit; on Android, by <strong>Google Play Billing</strong>. All payment processing, credit card details, billing addresses, and banking information are handled entirely by Apple or Google.
       </p>
       <p>
-        <strong>We do not collect, process, or store credit card numbers or financial credentials on our servers.</strong> We only receive anonymous transaction tokens and purchase confirmations from Google Play to unlock purchased features within the App.
+        <strong>We do not collect, process, or store credit card numbers or financial credentials on our servers.</strong> We only receive anonymous transaction tokens and purchase confirmations from the platform to unlock purchased features within the App.
       </p>
 
       <h2>3. How We Use Information</h2>
       <p>We and our service providers use the information described above to:</p>
       <ul>
         <li>Deliver gameplay features and generate daily puzzle levels.</li>
-        <li>Process and validate in-app purchases via Google Play Billing.</li>
-        <li>Monetize the free version through Google AdMob ads.</li>
+        <li>Sync your cloud save across device reinstalls and devices, if you signed in.</li>
+        <li>Process and validate in-app purchases via Apple or Google.</li>
+        <li>Monetize the free version through Google AdMob ads, subject to your consent choices.</li>
         <li>Identify bugs, crash events, and performance bottlenecks to improve app stability.</li>
         <li>Comply with applicable legal obligations and store platform policies.</li>
       </ul>
 
-      <h2>4. Data Storage and Retention</h2>
+      <h2>4. Tracking and Your Choices</h2>
       <p>
-        <strong>Local Storage:</strong> Your local game progression, puzzle completion history, audio settings, and unlocked modifiers are stored locally on your device via sandbox storage (SharedPreferences / SQLite). You can delete this data at any time by clearing the App's storage cache in Android Settings or uninstalling the App.
+        &ldquo;Tracking&rdquo; means linking your device&rsquo;s advertising identifier with data from third-party apps for targeted advertising. We only do this if you allow it:
+      </p>
+      <ul>
+        <li><strong>iOS:</strong> decline the ATT prompt, or revoke permission later in <em>Settings &gt; Privacy &amp; Security &gt; Tracking &gt; BREAKLOOP</em>. The App remains fully playable without tracking permission.</li>
+        <li><strong>Android:</strong> reset or delete your advertising ID in <em>Settings &gt; Google &gt; Ads</em>, or decline personalized ads in the App&rsquo;s consent form.</li>
+        <li><strong>Both platforms:</strong> you can withdraw or change ad-consent choices at any time via the in-game consent form or the App&rsquo;s settings.</li>
+      </ul>
+
+      <h2>5. Data Storage and Retention</h2>
+      <p>
+        <strong>Local Storage:</strong> your game progression, daily challenge state, audio and control settings, and unlockables are stored locally on your device in the App&rsquo;s sandbox (shared preferences). On iOS you can remove this data by deleting the App; on Android, by clearing the App&rsquo;s storage or uninstalling it.
       </p>
       <p>
-        <strong>Retention Policy:</strong> Because we do not operate a remote user profile database with identifiable personal records, we retain zero personal identifiers on private developer servers. Third-party providers (Google AdMob and Google Play) retain log and billing data in compliance with their statutory retention periods and standard data policies.
+        <strong>Cloud Storage:</strong> if you signed in, your cloud save (Section 1.B) is stored in Cloud Firestore and retained until you delete your account in the App or request deletion by email. Third-party providers (Google AdMob, Firebase, Apple, Google) retain log, analytics, and billing data in compliance with their statutory retention periods and standard data policies.
       </p>
 
-      <h2>5. User Rights Under GDPR (European Union / EEA / UK)</h2>
+      <h2>6. Account Deletion</h2>
+      <p>
+        You can delete your account and all data associated with it <strong>directly inside the App</strong>:
+      </p>
+      <ul>
+        <li><strong>Settings &rarr; Delete Account</strong> permanently deletes your cloud save, your account (Firebase Authentication), and your local progress. This cannot be undone.</li>
+        <li>You can also request deletion by emailing us (see Contact section); we will process the request and confirm once your account and cloud save are removed.</li>
+      </ul>
+
+      <h2>7. User Rights Under GDPR (European Union / EEA / UK)</h2>
       <p>
         If you are located in the European Economic Area (EEA), the United Kingdom, or Switzerland, you are entitled to specific rights under the <strong>General Data Protection Regulation (GDPR)</strong>:
       </p>
       <ul>
-        <li><strong>Right to Access:</strong> You may request confirmation of what personal data (if any) is being processed.</li>
-        <li><strong>Right to Rectification:</strong> You may request correction of inaccurate data.</li>
-        <li><strong>Right to Erasure (&ldquo;Right to be Forgotten&rdquo;):</strong> You may request deletion of your personal data.</li>
-        <li><strong>Right to Restrict or Object to Processing:</strong> You may object to the processing of your data for advertising purposes or revoke consent for personalized ads.</li>
-        <li><strong>Consent Withdrawal:</strong> You can manage or withdraw ad personalization consent at any time via in-game settings or your device's Google Ads Settings (<em>Settings &gt; Google &gt; Ads &gt; Delete or Reset advertising ID</em>).</li>
+        <li><strong>Right to Access:</strong> you may request confirmation of what personal data is being processed.</li>
+        <li><strong>Right to Rectification:</strong> you may request correction of inaccurate data.</li>
+        <li><strong>Right to Erasure (&ldquo;Right to be Forgotten&rdquo;):</strong> you may request deletion of your personal data &mdash; in the App (Settings &rarr; Delete Account) or by email.</li>
+        <li><strong>Right to Restrict or Object to Processing:</strong> you may object to the processing of your data for advertising purposes or revoke consent for personalized ads.</li>
+        <li><strong>Consent Withdrawal:</strong> you can manage or withdraw ad personalization consent at any time via the in-game consent form or your device&rsquo;s advertising settings.</li>
       </ul>
 
-      <h2>6. California Consumer Privacy Act (CCPA / CPRA)</h2>
+      <h2>8. California Consumer Privacy Act (CCPA / CPRA)</h2>
       <p>
         For California residents under the <strong>CCPA/CPRA</strong>:
       </p>
       <ul>
-        <li><strong>No Sale of Personal Information:</strong> We do not sell your personal information to third parties for monetary compensation.</li>
-        <li><strong>Opt-Out of Targeted Advertising:</strong> You can opt out of cross-context behavioral advertising by resetting or deleting your Google Advertising ID in Android settings.</li>
-        <li><strong>Non-Discrimination:</strong> We will never discriminate against you for exercising your privacy rights.</li>
+        <li><strong>No Sale of Personal Information:</strong> we do not sell your personal information to third parties for monetary compensation.</li>
+        <li><strong>Opt-Out of Sharing / Targeted Advertising:</strong> you can opt out by denying the ATT prompt on iOS, resetting or deleting your advertising ID, or declining personalized ads in the consent form.</li>
+        <li><strong>Right to Delete:</strong> via Settings &rarr; Delete Account in the App, or by email request.</li>
+        <li><strong>Non-Discrimination:</strong> we will never discriminate against you for exercising your privacy rights.</li>
       </ul>
 
-      <h2>7. Children's Privacy (COPPA Compliance)</h2>
+      <h2>9. Children's Privacy (COPPA Compliance)</h2>
       <p>
-        The App is designed for a general audience and is not directed at children under the age of 13 (or under 16 in the European Union). We do not knowingly collect personal information from children. If you are a parent or guardian and believe that your child has provided personal information to third-party SDKs through our App without parental consent, please contact us at <a href="mailto:naberezhnyiandrey@gmail.com">naberezhnyiandrey@gmail.com</a> and we will take immediate steps to address the request.
+        The App is designed for a general audience and is not directed at children under the age of 13 (or under 16 in the European Union). We do not knowingly collect personal information from children. If you are a parent or guardian and believe that your child has provided personal information through our App without parental consent, please contact us at <a href="mailto:naberezhnyiandrey@gmail.com">naberezhnyiandrey@gmail.com</a> and we will take immediate steps to address the request.
       </p>
 
-      <h2>8. Security</h2>
+      <h2>10. Security</h2>
       <p>
-        We prioritize the security of your data. The App communicates using industry-standard TLS/HTTPS encryption protocols. While no electronic transmission or storage method is 100% secure, we follow standard security practices and rely on Google's enterprise infrastructure for payments and ad delivery.
+        We prioritize the security of your data. The App communicates using industry-standard TLS/HTTPS encryption protocols, and cloud data is protected by Firebase Security Rules that restrict access to your own save only. While no electronic transmission or storage method is 100% secure, we follow standard security practices and rely on Apple&rsquo;s and Google&rsquo;s enterprise infrastructure for payments, accounts, and ad delivery.
       </p>
 
-      <h2>9. Changes to This Privacy Policy</h2>
+      <h2>11. Changes to This Privacy Policy</h2>
       <p>
         We may update our Privacy Policy periodically to reflect changes in our practices, app features, or regulatory requirements. Any updates will be published to this page with an updated &ldquo;Last Updated&rdquo; date. We encourage you to review this page periodically.
       </p>
 
       <div class="contact-card">
-        <h2>10. Contact Us &amp; Data Deletion Requests</h2>
+        <h2>12. Contact Us &amp; Data Deletion Requests</h2>
         <p>
           If you have questions, feedback, or requests regarding this Privacy Policy, your rights under GDPR/CCPA, or wish to request data deletion, please contact the developer directly:
         </p>
         <p style="margin-top: 0.75rem;">
-          <strong>Developer:</strong> Andrey Naberezhnyi<br>
           <strong>Application:</strong> BREAKLOOP: Daily AI Levels (<code>com.aubreyhm.breakloop</code>)<br>
           <strong>Email:</strong> <a href="mailto:naberezhnyiandrey@gmail.com">naberezhnyiandrey@gmail.com</a>
         </p>
@@ -302,7 +355,7 @@
     </main>
 
     <footer>
-      &copy; 2026 BREAKLOOP. All rights reserved. Distributed via Google Play Store.
+      &copy; 2026 BREAKLOOP. All rights reserved. Distributed via the Apple App Store and Google Play.
     </footer>
   </div>
 </body>
